@@ -9,7 +9,7 @@ Use this design system by default for every "standard" app Nico builds (internal
 
 ## Setup in a project
 1. Tailwind v4 + shadcn (`npx shadcn@latest init`).
-2. Add to `components.json`: `"registries": { "@interface": "https://OWNER.github.io/interface-ui/r/{name}.json" }`.
+2. Add to `components.json`: `"registries": { "@interface": "https://nicolasrenquin.github.io/interface-ui/r/{name}.json" }`.
 3. `npx shadcn@latest add @interface/theme` then the components needed (button, badge, tabs, search-field, filter-chips, kpi-card, pill-bar-chart, progress-list, section-header, data-table).
 4. Fonts Geist / Geist Mono; `<MotionConfig reducedMotion="user">` at the root.
 5. For anything not in the registry (dialog, dropdown, select, tooltip, toast, accordion, sheet…), use shadcn or @fluid components styled by the theme.

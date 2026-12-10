@@ -14,7 +14,7 @@ Prérequis : un projet React avec Tailwind CSS v4 et shadcn (`npx shadcn@latest 
 ```json
 {
   "registries": {
-    "@interface": "https://OWNER.github.io/interface-ui/r/{name}.json"
+    "@interface": "https://nicolasrenquin.github.io/interface-ui/r/{name}.json"
   }
 }
 ```
