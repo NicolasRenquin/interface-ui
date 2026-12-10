@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 — 2026-12-10
+
+- Skill `interface-ui` : ne s'applique plus aux sites web, uniquement aux apps.
+
 ## 1.0.1 — 2026-12-10
 
 - Publication sur GitHub Pages (compte NicolasRenquin), URL du registre renseignée dans le README et le skill.

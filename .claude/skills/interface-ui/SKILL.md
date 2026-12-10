@@ -1,6 +1,6 @@
 ---
 name: interface-ui
-description: Apply Nico's Interface UI design system whenever building or restyling an app or website UI for him (React, Tailwind v4, shadcn, Motion), unless he says the project has its own visual identity.
+description: Apply Nico's Interface UI design system whenever building or restyling an app UI for him (React, Tailwind v4, shadcn, Motion), unless he says the project has its own visual identity.
 ---
 
 # Interface UI
@@ -25,4 +25,4 @@ Use this design system by default for every "standard" app Nico builds (internal
 - Responsive: full sidebar ≥1200px, icon rail 768–1199px, bottom tab bar and card lists <768px.
 - French UI by default, sentence case, fr-BE number formats (48 920,00 €).
 
-Full reference: https://nicolasrenquin.github.io/interface-ui/ (source: docs/index.html in github.com/NicolasRenquin/interface-ui). For a site that is not React + Tailwind v4, recreate the theme tokens as CSS variables and follow the same rules.
+Full reference: https://nicolasrenquin.github.io/interface-ui/ (source: docs/index.html in github.com/NicolasRenquin/interface-ui).

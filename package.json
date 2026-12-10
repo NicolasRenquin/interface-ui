@@ -1,6 +1,6 @@
 {
   "name": "interface-ui",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Interface UI \u2014 design system de Nico : registre shadcn + documentation.",
   "scripts": {
     "typecheck": "tsc -p .",
