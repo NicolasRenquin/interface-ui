@@ -5,7 +5,7 @@ Ce dépôt est le design system de Nico (entrepreneur, Belgique). Il contient la
 ## Publier le projet (première fois)
 
 Si le dépôt n'est pas encore sur GitHub :
-1. `git init -b main && git add -A && git commit -m "Interface UI 1.0.0"`
+1. Le dépôt local est déjà initialisé et commité sur `main` (sinon : `git init -b main && git add -A && git commit -m "Interface UI 1.0.0"`).
 2. `gh repo create interface-ui --public --source=. --push` (public : GitHub Pages gratuit et registre accessible sans jeton ; demander à Nico s'il préfère privé).
 3. Activer Pages avec GitHub Actions : `gh api -X POST repos/{owner}/interface-ui/pages -f build_type=workflow` (ou Settings → Pages → Source : GitHub Actions).
 4. Remplacer `OWNER` par le compte GitHub dans `README.md` et `registry.json` (`homepage`), committer, pousser.
