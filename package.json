@@ -1,0 +1,25 @@
+{
+  "name": "interface-ui",
+  "version": "1.0.0",
+  "description": "Interface UI \u2014 design system de Nico : registre shadcn + documentation.",
+  "scripts": {
+    "typecheck": "tsc -p .",
+    "registry:build": "shadcn build",
+    "site": "rm -rf _site && mkdir -p _site && cp docs/index.html _site/ && cp -r public/r _site/r",
+    "build": "npm run typecheck && npm run registry:build && npm run site"
+  },
+  "devDependencies": {
+    "@radix-ui/react-slot": "^1.1.1",
+    "@types/react": "^19.0.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.468.0",
+    "motion": "^11.15.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "shadcn": "^3.5.0",
+    "tailwind-merge": "^2.5.5",
+    "typescript": "^5.6.3"
+  },
+  "private": true
+}

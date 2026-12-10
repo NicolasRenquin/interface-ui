@@ -1,0 +1,342 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "interface",
+  "homepage": "https://github.com/OWNER/interface-ui",
+  "items": [
+    {
+      "name": "theme",
+      "type": "registry:theme",
+      "title": "Interface UI theme",
+      "description": "Couleurs monochromes (canvas lilas, surfaces blanches, action noire), rayons, ombres et polices Geist, en clair et en sombre.",
+      "cssVars": {
+        "theme": {
+          "font-sans": "var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif",
+          "font-mono": "var(--font-geist-mono), ui-monospace, monospace",
+          "radius": "1rem",
+          "radius-control": "9999px",
+          "radius-item": "8px",
+          "radius-pop": "12px",
+          "color-brand": "var(--brand)",
+          "color-brand-foreground": "var(--brand-foreground)",
+          "color-success": "var(--success)",
+          "color-warning": "var(--warning)",
+          "shadow-surface": "var(--sh-surface)",
+          "shadow-pop": "var(--sh-pop)",
+          "shadow-float": "var(--sh-float)"
+        },
+        "light": {
+          "background": "#f4f3f7",
+          "foreground": "#111114",
+          "card": "#ffffff",
+          "card-foreground": "#111114",
+          "popover": "#ffffff",
+          "popover-foreground": "#111114",
+          "primary": "#111114",
+          "primary-foreground": "#ffffff",
+          "secondary": "#ffffff",
+          "secondary-foreground": "#111114",
+          "muted": "#e9e8ee",
+          "muted-foreground": "#63636e",
+          "accent": "rgba(17, 17, 20, 0.045)",
+          "accent-foreground": "#111114",
+          "destructive": "#e5484d",
+          "border": "#e9e8ee",
+          "input": "#dcdbe2",
+          "ring": "#111114",
+          "brand": "#111114",
+          "brand-foreground": "#ffffff",
+          "success": "#1f9d63",
+          "warning": "#d97706",
+          "sh-surface": "0 0 0 1px rgba(17,17,20,.07), 0 1px 2px rgba(17,17,20,.05)",
+          "sh-pop": "0 0 0 1px rgba(17,17,20,.06), 0 6px 16px -4px rgba(17,17,20,.10), 0 2px 4px rgba(17,17,20,.04)",
+          "sh-float": "0 0 0 1px rgba(17,17,20,.06), 0 24px 48px -12px rgba(17,17,20,.22), 0 4px 12px rgba(17,17,20,.06)",
+          "sidebar": "#f4f3f7",
+          "sidebar-foreground": "#111114",
+          "sidebar-accent": "#e9e8ee",
+          "sidebar-accent-foreground": "#111114",
+          "sidebar-border": "#e9e8ee",
+          "sidebar-ring": "#111114",
+          "chart-1": "#111114",
+          "chart-2": "#a1a1ab",
+          "chart-3": "#e5484d",
+          "chart-4": "#63636e",
+          "chart-5": "#dcdbe2"
+        },
+        "dark": {
+          "background": "#0f0f11",
+          "foreground": "#f4f4f6",
+          "card": "#18181b",
+          "card-foreground": "#f4f4f6",
+          "popover": "#212125",
+          "popover-foreground": "#f4f4f6",
+          "primary": "#f4f4f6",
+          "primary-foreground": "#111114",
+          "secondary": "#18181b",
+          "secondary-foreground": "#f4f4f6",
+          "muted": "#1f1f23",
+          "muted-foreground": "#9b9ba6",
+          "accent": "rgba(255, 255, 255, 0.055)",
+          "accent-foreground": "#f4f4f6",
+          "destructive": "#ff6369",
+          "border": "#26262b",
+          "input": "#34343a",
+          "ring": "#f4f4f6",
+          "brand": "#f4f4f6",
+          "brand-foreground": "#111114",
+          "success": "#3dd68c",
+          "warning": "#ffb224",
+          "sh-surface": "0 0 0 1px rgba(255,255,255,.07)",
+          "sh-pop": "0 0 0 1px rgba(255,255,255,.08), 0 8px 24px -4px rgba(0,0,0,.55)",
+          "sh-float": "0 0 0 1px rgba(255,255,255,.09), 0 24px 56px -12px rgba(0,0,0,.75)",
+          "sidebar": "#0f0f11",
+          "sidebar-foreground": "#f4f4f6",
+          "sidebar-accent": "#1f1f23",
+          "sidebar-accent-foreground": "#f4f4f6",
+          "sidebar-border": "#26262b",
+          "sidebar-ring": "#f4f4f6",
+          "chart-1": "#f4f4f6",
+          "chart-2": "#5f5f69",
+          "chart-3": "#ff6369",
+          "chart-4": "#9b9ba6",
+          "chart-5": "#34343a"
+        }
+      }
+    },
+    {
+      "name": "springs",
+      "type": "registry:lib",
+      "title": "Springs",
+      "description": "Les trois springs Motion (fast, moderate, slow) et leurs sorties.",
+      "dependencies": [
+        "motion"
+      ],
+      "files": [
+        {
+          "path": "registry/interface/lib/springs.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "use-fluid-hover",
+      "type": "registry:hook",
+      "title": "useFluidHover",
+      "description": "Un seul surlignage qui glisse vers l'élément le plus proche du pointeur.",
+      "files": [
+        {
+          "path": "registry/interface/hooks/use-fluid-hover.ts",
+          "type": "registry:hook"
+        }
+      ]
+    },
+    {
+      "name": "fluid-hover",
+      "type": "registry:ui",
+      "title": "Fluid hover highlight",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://ui.shadcn.com/r/styles/new-york-v4/utils.json",
+        "@interface/springs",
+        "@interface/use-fluid-hover"
+      ],
+      "files": [
+        {
+          "path": "registry/interface/ui/fluid-hover.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "button",
+      "type": "registry:ui",
+      "title": "Button",
+      "description": "Pill noire pour l'action principale ; secondaire, tertiaire, ghost, contour, destructif ; chargement et pastille.",
+      "dependencies": [
+        "@radix-ui/react-slot",
+        "class-variance-authority",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://ui.shadcn.com/r/styles/new-york-v4/utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/interface/ui/button.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "badge",
+      "type": "registry:ui",
+      "title": "Badge, Status, Count, Tag",
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "registryDependencies": [
+        "https://ui.shadcn.com/r/styles/new-york-v4/utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/interface/ui/badge.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "tabs",
+      "type": "registry:ui",
+      "title": "Tabs",
+      "description": "Segmenté, encre, soulignement, éditorial et navigation d'en-tête ; indicateur sur spring.moderate.",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://ui.shadcn.com/r/styles/new-york-v4/utils.json",
+        "@interface/springs",
+        "@interface/fluid-hover",
+        "@interface/badge"
+      ],
+      "files": [
+        {
+          "path": "registry/interface/ui/tabs.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "search-field",
+      "type": "registry:ui",
+      "title": "Search field",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://ui.shadcn.com/r/styles/new-york-v4/utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/interface/ui/search-field.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "filter-chips",
+      "type": "registry:ui",
+      "title": "Filter chips",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://ui.shadcn.com/r/styles/new-york-v4/utils.json",
+        "@interface/springs"
+      ],
+      "files": [
+        {
+          "path": "registry/interface/ui/filter-chips.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "kpi-card",
+      "type": "registry:ui",
+      "title": "KPI card & Stat pill",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://ui.shadcn.com/r/styles/new-york-v4/utils.json",
+        "@interface/springs"
+      ],
+      "files": [
+        {
+          "path": "registry/interface/ui/kpi-card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "pill-bar-chart",
+      "type": "registry:ui",
+      "title": "Pill bar chart & Stacked bar",
+      "dependencies": [
+        "motion"
+      ],
+      "registryDependencies": [
+        "https://ui.shadcn.com/r/styles/new-york-v4/utils.json",
+        "@interface/springs"
+      ],
+      "files": [
+        {
+          "path": "registry/interface/ui/pill-bar-chart.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "progress-list",
+      "type": "registry:ui",
+      "title": "Progress list",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://ui.shadcn.com/r/styles/new-york-v4/utils.json",
+        "@interface/springs",
+        "@interface/use-fluid-hover"
+      ],
+      "files": [
+        {
+          "path": "registry/interface/ui/progress-list.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "section-header",
+      "type": "registry:ui",
+      "title": "Section header, Info pill, Carousel nav, Display title",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://ui.shadcn.com/r/styles/new-york-v4/utils.json"
+      ],
+      "files": [
+        {
+          "path": "registry/interface/ui/section-header.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "data-table",
+      "type": "registry:ui",
+      "title": "Data table & Period grid",
+      "description": "Tableau de classement : filet noir, survol fluide, sélection, tri animé, lignes extensibles ; grille de périodes.",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ],
+      "registryDependencies": [
+        "https://ui.shadcn.com/r/styles/new-york-v4/utils.json",
+        "@interface/springs",
+        "@interface/fluid-hover",
+        "@interface/use-fluid-hover"
+      ],
+      "files": [
+        {
+          "path": "registry/interface/ui/data-table.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    }
+  ]
+}
