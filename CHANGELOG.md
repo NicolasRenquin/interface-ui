@@ -3,6 +3,7 @@
 ## 1.0.1 — 2026-12-10
 
 - Publication sur GitHub Pages (compte NicolasRenquin), URL du registre renseignée dans le README et le skill.
+- Skill `interface-ui` : couvre aussi les sites web, renvoie vers la doc en ligne.
 - Workflow de déploiement : actions passées sur Node 24 (checkout v7, setup-node v7, upload-pages-artifact v5, deploy-pages v5).
 
 ## 1.0.0 — 2026-12-10
